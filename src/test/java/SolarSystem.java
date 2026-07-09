@@ -9,6 +9,10 @@ public class SolarSystem {
         SunFeature sf=new SunFeature();
         sf.color="yellow";
         sf.temp="1234k";
+
+        StarFeature starf=new StarFeature();
+        starf.name="Chandran";
+        starf.color="mikly white";
     }
 
 }
