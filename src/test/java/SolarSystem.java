@@ -9,6 +9,10 @@ public class SolarSystem {
         SunFeature sf=new SunFeature();
         sf.color="yellow";
         sf.temp="1234k";
+        
+        MoonFeature mf=new MoonFeature();
+        mf.color="white";
+        mf.shape="round";
     }
 
 }
