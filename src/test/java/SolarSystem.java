@@ -5,6 +5,10 @@ public class SolarSystem {
         bb.planet="3";
         bb.stars="10";
         System.out.println("Solar System is ready");
+
+        SunFeature sf=new SunFeature();
+        sf.color="yellow";
+        sf.temp="1234k";
     }
 
 }
