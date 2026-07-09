@@ -13,6 +13,10 @@ public class SolarSystem {
         MoonFeature mf=new MoonFeature();
         mf.color="white";
         mf.shape="round";
+
+        StarFeature starf=new StarFeature();
+        starf.name="Chandran";
+        starf.color="mikly white";
     }
 
 }
